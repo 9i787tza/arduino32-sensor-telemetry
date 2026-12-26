@@ -2,7 +2,7 @@
 
 ESP32 Arduino firmware and a C11 serial receiver based on the temperature, humidity and presence monitoring shown in `arduino32sensor (1)(1).mp4`.
 
-## Capabilities
+## Capabilitie
 
 - Real DHT acquisition and debounced PIR presence input.
 - Fixed 20-byte binary frames with CRC-16/CCITT-FALSE integrity checks.
